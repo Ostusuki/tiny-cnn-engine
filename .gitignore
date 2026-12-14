@@ -1,0 +1,10 @@
+# CIFAR-10 download (~340 MB), re-created by the training script
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / notebook
+.vscode/
+.ipynb_checkpoints/
